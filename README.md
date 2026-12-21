@@ -1,14 +1,14 @@
-<p align="center"><img src="screens/icon.svg" width="72" height="72" alt="승무온 열차 아이콘"></p>
-<h1 align="center">승무온</h1>
+<p align="center"><img src="screens/icon.png" width="72" height="72" alt="승무교본 열차 아이콘"></p>
+<h1 align="center">승무교본</h1>
 <p align="center"><strong>내 근무부터 동료와의 약속까지, 한눈에 보는 승무 달력</strong><br>Android 앱 · 홈 화면 위젯 · 비영리 개인 프로젝트</p>
 
 [앱과 위젯](#앱과-위젯) · [열차조회](#열차조회) · [운행정보 이용 안내](#운행정보-이용-안내) · [설치 파일과 변경 내역](https://github.com/e-hora/seungmuon-downloads/releases/latest)
 
 기관사로 일하는 아버지와 동료분들이 교대근무 일정을 한눈에 확인할 수 있도록 만든 앱입니다. 철도 현직자 100명 미만의 이용을 예상하며 광고나 유료 기능은 없습니다. 한국철도공사의 공식 앱이 아닙니다.
 
-> **승무온 1.0.16에서 월말 야간근무 행로표 갱신과 앱·위젯의 검색 및 모임 입력을 개선했습니다.** [설치 파일 받기](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [1.0.16 변경 내역](https://github.com/e-hora/seungmuon-downloads/releases/tag/v1.0.16)
+> **승무온의 새 이름은 승무교본입니다. 기존 앱에서 바로 업데이트할 수 있습니다.** [설치 파일 받기](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [1.1.0 변경 내역](https://github.com/e-hora/seungmuon-downloads/releases/tag/v1.1.0)
 >
-> 아래 화면은 가상 자료로 만든 예시입니다. 현재 버전과 일부 배치가 다를 수 있습니다.
+> 1.1.0에서는 동료 이름이 빈 근무표도 저장하고, 앱과 위젯에서 열차의 현재 구간과 주변 역을 볼 수 있습니다. 아래 화면은 이전 이름으로 만든 가상 자료 예시입니다.
 
 ## 앱과 위젯
 
@@ -23,6 +23,8 @@
 ![왼쪽은 동료 검색과 고정 목록, 오른쪽은 동료 세 명과 오후 6시부터 두 시간 동안 만날 날짜를 찾는 예시입니다.](screens/crew.png)
 
 ## 열차조회
+
+상단 그림에는 최대 세 역과 열차가 표시됩니다. 운행 중 그림의 위치는 조회 시점의 출발 시각과 지연을 반영한 추정치입니다. 시각 정보가 부족하면 구간 중앙에 표시하며, 구간을 특정하기 어려우면 상태 문구만 보여 줍니다. 업무에 필요한 정보는 공식 시스템에서 확인하세요.
 
 **운행일자와 열차번호로 한 번에 열차 한 편만** 조회하는 방식입니다. 앱과 위젯의 근무 상세에서 열차번호를 누르면 행로표의 해당 운전 구간 출발일로 조회합니다. 중간역에서 인수해 열차가 처음 출발한 날짜와 다르다면 ‘다시 검색’에서 운행일을 바꿀 수 있습니다. 다른 열차는 검색창에서 날짜와 번호를 직접 지정하세요. 일부 운행일과 열차에서 API 오류가 확인돼 운영팀에 문의했습니다. 오류가 나면 잠시 후 다시 시도해 주세요.
 
@@ -43,9 +45,9 @@
 
 - 근무 상세에서 열차번호를 누르거나 직접 검색하면 선택한 열차 한 편만 조회합니다. 홈에 위젯을 두거나 근무표를 여는 동작으로 전체 열차를 미리 조회하지 않습니다.
 - 조회 결과를 보고 있는 동안 60초마다 갱신합니다. 화면을 닫거나 다른 화면으로 이동하면 중단합니다. 같은 운행일과 열차번호의 결과는 중계 서버에서 60초간 재사용하고 동시에 들어온 같은 요청은 하나로 합칩니다.
-- 승무온은 열차조회 시 앱 서명과 기기 증명을 확인합니다. XRois 로그인은 열차조회 인증과 분리되어 있습니다. 기기 인증이 지원되지 않으면 열차조회가 제한될 수 있습니다.
+- 승무교본은 열차조회 시 앱 서명과 기기 증명을 확인합니다. XRois 로그인은 열차조회 인증과 분리되어 있습니다. 기기 인증이 지원되지 않으면 열차조회가 제한될 수 있습니다.
 - API 키는 서버에만 보관합니다. NXLogis에 전달하는 조회 조건은 운행일과 열차번호입니다. XRois 계정 정보나 근무표는 보내지 않습니다.
 
 ---
 
-[최신 APK 다운로드](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [전체 버전 기록](https://github.com/e-hora/seungmuon-downloads/releases) · [아이콘 라이선스](screens/NOTICE.txt)
+[최신 APK 다운로드](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [전체 버전 기록](https://github.com/e-hora/seungmuon-downloads/releases) · [화면 아이콘 라이선스](screens/NOTICE.txt)
