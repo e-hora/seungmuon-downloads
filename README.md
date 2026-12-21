@@ -6,9 +6,9 @@
 
 기관사로 일하는 아버지와 동료분들이 교대근무 일정을 한눈에 확인할 수 있도록 만든 앱입니다. 철도 현직자 100명 미만의 이용을 예상하며 광고나 유료 기능은 없습니다. 한국철도공사의 공식 앱이 아닙니다.
 
-> **승무온의 새 이름은 승무교본입니다. 기존 앱에서 바로 업데이트할 수 있습니다.** [설치 파일 받기](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [1.1.0 변경 내역](https://github.com/e-hora/seungmuon-downloads/releases/tag/v1.1.0)
+> **승무온의 새 이름은 승무교본입니다. 기존 앱에서 바로 업데이트할 수 있습니다.** [설치 파일 받기](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [1.1.1 변경 내역](https://github.com/e-hora/seungmuon-downloads/releases/tag/v1.1.1)
 >
-> 1.1.0에서는 동료 이름이 빈 근무표도 저장하고, 앱과 위젯에서 열차의 현재 구간과 주변 역을 볼 수 있습니다. 아래 화면은 이전 이름으로 만든 가상 자료 예시입니다.
+> 1.1.1에서는 출발 전 시간표를 첫 역부터 보여 줍니다. 앱과 위젯에서 빈 시각이 00:00으로 보이거나 마지막 역으로 잘못 이동하는 문제를 고쳤습니다. 아래 화면은 이전 이름으로 만든 가상 자료 예시입니다.
 
 ## 앱과 위젯
 
