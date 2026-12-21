@@ -6,7 +6,7 @@
 
 기관사로 일하는 아버지와 동료분들이 교대근무 일정을 한눈에 확인할 수 있도록 만든 앱입니다. 철도 현직자 100명 미만의 이용을 예상하며 광고나 유료 기능은 없습니다. 한국철도공사의 공식 앱이 아닙니다.
 
-> **승무온 1.0.15에서 야간근무 열차의 조회 날짜와 검색 안정성을 개선했습니다.** [설치 파일 받기](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [1.0.15 변경 내역](https://github.com/e-hora/seungmuon-downloads/releases/tag/v1.0.15)
+> **승무온 1.0.16에서 월말 야간근무 행로표 갱신과 앱·위젯의 검색 및 모임 입력을 개선했습니다.** [설치 파일 받기](https://github.com/e-hora/seungmuon-downloads/releases/latest/download/Seungmuon.apk) · [1.0.16 변경 내역](https://github.com/e-hora/seungmuon-downloads/releases/tag/v1.0.16)
 >
 > 아래 화면은 가상 자료로 만든 예시입니다. 현재 버전과 일부 배치가 다를 수 있습니다.
 
